@@ -400,7 +400,10 @@ const games = [
 						AI agents on rails. Agents run through workflows your team defines and approves, with
 						your own skills, connectors and LLM keys, so cost per run is predictable.
 					</p>
-					<a class="cta-link" href={withBase("/contact/?topic=piecewise-pilot")}>Request a free pilot ›</a>
+					<div class="pw-links">
+						<a class="cta-link" href="https://piecewise.ravikverma.com">Visit the site ›</a>
+						<a class="cta-link" href={withBase("/contact/?topic=piecewise-pilot")}>Request a free pilot ›</a>
+					</div>
 				</div>
 			</div>
 		</section>
@@ -872,6 +875,11 @@ const games = [
 		display: flex;
 		align-items: center;
 		justify-content: center;
+	}
+	.pw-links {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 6px 20px;
 	}
 	.pw-body {
 		padding: 14px 18px 18px;

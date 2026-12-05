@@ -71,6 +71,7 @@ export const projects: Project[] = [
 	{
 		slug: "piecewise",
 		name: "Piecewise",
+		href: "https://piecewise.ravikverma.com",
 		badge: "Product",
 		status: "In development",
 		featured: true,
